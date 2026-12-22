@@ -1,7 +1,11 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "minilytics",
+  "name": "minilytics-rp",
   "main": "src/worker/index.ts",
+  "routes": [
+    { "pattern": "analytics.rawoolpublications.com", "custom_domain": true }
+  ],
+  "workers_dev": false,
   "compatibility_date": "2025-09-01",
   "observability": { "enabled": true },
   "assets": {
@@ -13,8 +17,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "minilytics",
-      "database_id": "0e5ff7e4-49c9-4e81-9b33-3efc0fac6a7f",
+      "database_name": "minilytics-rp",
+      "database_id": "e6c168fa-8e92-445f-a2a5-3eb8746aaf96",
       "migrations_dir": "migrations"
     }
   ]
